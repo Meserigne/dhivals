@@ -1,30 +1,73 @@
 <script setup lang="ts">
 const { t, locale } = useI18n()
 const config = useRuntimeConfig()
-const requestURL = useRequestURL()
 
 const siteUrl = 'https://www.dhivals.com'
-const ogImage = `${siteUrl}/assets/hero1.jpg`
 
 const i18nHead = useLocaleHead({
   addDirAttribute: true,
   addSeoAttributes: true,
 })
 
-const pageUrl = computed(() => {
-  if (locale.value === 'en') return `${siteUrl}/en`
-  return `${siteUrl}/`
-})
-
-const pageTitle = computed(() => t('seo.pageTitle'))
-const pageDescription = computed(() => t('seo.description'))
+const jsonLd = computed(() =>
+  JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${siteUrl}/#organization`,
+        name: 'Dhivals',
+        url: siteUrl,
+        logo: `${siteUrl}/assets/logo.png`,
+        email: 'Pmo@dhivals.com',
+        description: t('seo.home.description'),
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Dakar',
+          addressCountry: 'SN',
+        },
+        areaServed: [
+          { '@type': 'Country', name: 'Senegal' },
+          { '@type': 'Place', name: 'West Africa' },
+        ],
+        sameAs: [
+          'https://www.linkedin.com/company/dhivals/',
+          'https://www.instagram.com/dhivals/',
+        ],
+      },
+      {
+        '@type': 'ProfessionalService',
+        '@id': `${siteUrl}/#service`,
+        name: 'Dhivals',
+        url: siteUrl,
+        image: `${siteUrl}/assets/hero1.jpg`,
+        email: 'Pmo@dhivals.com',
+        parentOrganization: { '@id': `${siteUrl}/#organization` },
+        areaServed: [
+          { '@type': 'Country', name: 'Senegal' },
+          { '@type': 'Place', name: 'West Africa' },
+        ],
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Dakar',
+          addressCountry: 'SN',
+        },
+        serviceType: [
+          'Strategic consulting',
+          'ESG and social performance',
+          'Stakeholder and territorial engagement',
+          'Leadership advisory',
+        ],
+      },
+    ],
+  }),
+)
 
 useHead(() => {
   const verification = String(config.public.googleSiteVerification || '').trim()
   const meta = [...(i18nHead.value.meta || [])].filter((item) => {
     const name = 'name' in item ? String(item.name || '') : ''
     const property = 'property' in item ? String(item.property || '') : ''
-    // Keep hreflang-related locale tags; drop weak default titles from i18n head
     return !(
       name === 'description' ||
       property === 'og:title' ||
@@ -44,52 +87,17 @@ useHead(() => {
       ...i18nHead.value.htmlAttrs,
       lang: locale.value === 'en' ? 'en' : 'fr',
     },
-    title: pageTitle.value,
-    titleTemplate: '%s',
-    link: [
-      ...(i18nHead.value.link || []).filter(
-        (l) => !('rel' in l && l.rel === 'canonical'),
-      ),
-      { rel: 'canonical', href: pageUrl.value },
-    ],
+    link: (i18nHead.value.link || []).filter(
+      (l) => !('rel' in l && l.rel === 'canonical'),
+    ),
     meta,
     script: [
       {
         type: 'application/ld+json',
-        innerHTML: JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Organization',
-          name: 'Dhivals',
-          url: siteUrl,
-          logo: `${siteUrl}/assets/logo.png`,
-          email: 'marianne.ngom@dhivals.com',
-          description: pageDescription.value,
-          sameAs: [
-            'https://www.linkedin.com/company/dhivals/',
-            'https://www.instagram.com/dhivals/',
-          ],
-        }),
+        innerHTML: jsonLd.value,
       },
     ],
   }
-})
-
-useSeoMeta({
-  title: pageTitle,
-  description: pageDescription,
-  ogTitle: pageTitle,
-  ogDescription: pageDescription,
-  ogType: 'website',
-  ogUrl: pageUrl,
-  ogLocale: () => (locale.value === 'en' ? 'en_US' : 'fr_FR'),
-  ogImage,
-  ogImageAlt: () => t('seo.ogAlt'),
-  twitterCard: 'summary_large_image',
-  twitterTitle: pageTitle,
-  twitterDescription: pageDescription,
-  twitterImage: ogImage,
-  robots: () =>
-    requestURL.hostname.includes('vercel.app') ? 'noindex,follow' : 'index,follow',
 })
 </script>
 

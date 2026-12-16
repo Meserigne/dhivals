@@ -61,9 +61,7 @@ function toggle() {
 
 function goContact() {
   open.value = false
-  if (import.meta.client) {
-    window.location.href = `${localePath({ name: 'index' })}#contact`
-  }
+  void navigateTo(localePath({ name: 'contact' }))
 }
 
 watch(

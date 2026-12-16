@@ -1,8 +1,42 @@
 {
   "seo": {
-    "pageTitle": "Dhivals - Conseil stratégique et Impact durable",
-    "description": "Dhivals accompagne les organisations, institutions et leaders à aligner vision, performance et impact pour construire un futur durable, ancré dans les réalités locales.",
-    "ogAlt": "Dhivals, conseil stratégique et impact durable"
+    "pageTitle": "Dhivals — Conseil stratégique, ESG et impact au Sénégal",
+    "description": "Cabinet de conseil à Dakar : stratégie, ESG, performance sociale, territoires et leadership. Dhivals relie stratégie, durabilité, personnes et territoires en Afrique de l’Ouest.",
+    "ogAlt": "Dhivals, conseil stratégique et impact durable au Sénégal",
+    "home": {
+      "title": "Dhivals — Conseil stratégique, ESG et impact au Sénégal",
+      "description": "Cabinet de conseil à Dakar : stratégie, ESG, performance sociale, territoires et leadership. Dhivals relie stratégie, durabilité, personnes et territoires en Afrique de l’Ouest."
+    },
+    "services": {
+      "title": "Services conseil ESG et stratégie — Dhivals Sénégal",
+      "description": "Offres Dhivals à Dakar : stratégie et transformation, ESG et performance sociale, parties prenantes et territoires, leadership et capacités.",
+      "h1": "Conseil stratégique, ESG et impact au Sénégal",
+      "lead": "Quatre accompagnements pour relier vision, performance et impact, ancrés dans les réalités du Sénégal et de l’Afrique de l’Ouest."
+    },
+    "approach": {
+      "title": "Notre approche d’accompagnement — Dhivals",
+      "description": "Méthode Dhivals : écoute et diagnostic, co-construction, mise en œuvre, évaluation d’impact. Cabinet de conseil à Dakar.",
+      "h1": "Une approche d’accompagnement ancrée au Sénégal",
+      "lead": "Nous travaillons avec les organisations, institutions et leaders pour passer de l’intention à des résultats mesurables."
+    },
+    "contact": {
+      "title": "Contact Dhivals — Pmo{'@'}dhivals.com – Dakar, Sénégal",
+      "description": "Contactez Dhivals à Dakar : formulaire en ligne ou Pmo{'@'}dhivals.com. Conseil stratégique, ESG et impact en Afrique de l’Ouest.",
+      "h1": "Contactez Dhivals à Dakar",
+      "lead": "Parlez-nous de votre organisation, de vos enjeux ESG ou de votre feuille de route. L’équipe vous répond depuis Dakar."
+    },
+    "legal": {
+      "title": "Mentions légales — Dhivals",
+      "description": "Mentions légales du site Dhivals, cabinet de conseil à Dakar, Sénégal."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité — Dhivals",
+      "description": "Comment Dhivals collecte et utilise les données du formulaire de contact et du site www.dhivals.com."
+    },
+    "cookies": {
+      "title": "Politique cookies — Dhivals",
+      "description": "Informations sur les cookies et traceurs utilisés sur le site Dhivals."
+    }
   },
   "nav": {
     "aria": "Navigation principale",
@@ -38,7 +72,7 @@
     "titleBefore": "Là où la ",
     "titleHighlight": "vision",
     "titleAfter": " devient impact",
-    "lead": "Dhivals accompagne les organisations, institutions et leaders à aligner vision, performance et impact pour construire un futur durable, ancré dans les réalités locales.",
+    "lead": "Cabinet de conseil à Dakar, Dhivals accompagne les organisations, institutions et leaders à aligner vision, performance et impact, en Sénégal et en Afrique de l’Ouest.",
     "ctaServices": "Nos services",
     "ctaContact": "Contactez-Nous",
     "footerTagline": "Structuring impact. Enabling change."
@@ -198,6 +232,7 @@
       "terms": "Conditions générales",
       "privacy": "Confidentialité",
       "cookies": "Cookies",
+      "contact": "Contact",
       "resources": "Ressources",
       "blog": "Blog",
       "documents": "Documents"
@@ -207,6 +242,40 @@
       "twitter": "Dhivals sur X",
       "instagram": "Dhivals sur Instagram",
       "linkedin": "Dhivals sur LinkedIn"
+    }
+  },
+  "legal": {
+    "terms": {
+      "title": "Mentions légales",
+      "lead": "Informations sur l’éditeur du site Dhivals.",
+      "paragraphs": [
+        "Le site www.dhivals.com est édité par Dhivals, cabinet de conseil stratégique, ESG et impact, basé à Dakar, Sénégal.",
+        "Contact public : Pmo{'@'}dhivals.com. LinkedIn : https://www.linkedin.com/company/dhivals/",
+        "Le site présente les activités de conseil de Dhivals (stratégie et transformation, ESG et performance sociale, parties prenantes et territoires, leadership et capacités) et permet de prendre contact via un formulaire.",
+        "Les contenus (textes, visuels, marques) sont protégés. Toute reproduction non autorisée est interdite.",
+        "Dhivals s’efforce d’assurer l’exactitude des informations publiées, sans garantie d’exhaustivité. L’éditeur peut modifier le site à tout moment."
+      ]
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "lead": "Comment nous traitons les données que vous nous confiez.",
+      "paragraphs": [
+        "Lorsque vous utilisez le formulaire de contact, Dhivals collecte les informations que vous renseignez (nom, e-mail, organisation, message) afin de traiter votre demande et de vous répondre.",
+        "Ces données sont destinées à l’équipe Dhivals (contact : Pmo{'@'}dhivals.com) et ne sont pas vendues. Elles peuvent transiter par nos prestataires d’hébergement et d’e-mail, uniquement pour l’exploitation du site et l’envoi des messages.",
+        "L’assistant conversationnel du site sert à orienter les visiteurs ; ne communiquez pas d’informations sensibles dans le chat.",
+        "Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à Pmo{'@'}dhivals.com.",
+        "Le site est hébergé chez Vercel. Les journaux techniques nécessaires au fonctionnement et à la sécurité peuvent être conservés pour une durée limitée."
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "lead": "Traceurs utilisés pour le fonctionnement du site.",
+      "paragraphs": [
+        "Dhivals utilise un cookie de préférence linguistique (dhivals_i18n) afin de mémoriser le français ou l’anglais.",
+        "Des cookies ou stockages techniques liés à l’hébergement et à la sécurité du site peuvent être déposés. Ils sont nécessaires au fonctionnement.",
+        "Le site n’intègre pas, à ce jour, de bandeau publicitaire tiers. Si des outils de mesure d’audience sont ajoutés, cette page sera mise à jour.",
+        "Vous pouvez paramétrer les cookies dans votre navigateur. Pour toute question : Pmo{'@'}dhivals.com."
+      ]
     }
   }
 }

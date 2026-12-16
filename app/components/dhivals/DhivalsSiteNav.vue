@@ -5,15 +5,28 @@ const switchLocalePath = useSwitchLocalePath()
 const route = useRoute()
 
 const navItems = [
-  { hash: '#histoire', labelKey: 'nav.story' },
-  { hash: '#services', labelKey: 'nav.services' },
-  { hash: '#approche', labelKey: 'nav.approach' },
-  { hash: '#pourquoi', labelKey: 'nav.why' },
-  { hash: '#contact', labelKey: 'nav.contact' },
+  { name: 'index', hash: '#histoire', labelKey: 'nav.story' },
+  { name: 'services', labelKey: 'nav.services' },
+  { name: 'approche', labelKey: 'nav.approach' },
+  { name: 'index', hash: '#pourquoi', labelKey: 'nav.why' },
+  { name: 'contact', labelKey: 'nav.contact' },
 ] as const
 
-function sectionHref(hash: string) {
-  return `${localePath({ name: 'index' })}${hash}`
+function routeBaseName(name: unknown) {
+  return String(name || '').split('___')[0]
+}
+
+function itemTo(item: (typeof navItems)[number]) {
+  const path = localePath({ name: item.name })
+  return 'hash' in item && item.hash ? `${path}${item.hash}` : path
+}
+
+function isActive(item: (typeof navItems)[number]) {
+  const current = routeBaseName(route.name)
+  if ('hash' in item && item.hash) {
+    return current === 'index' && route.hash === item.hash
+  }
+  return current === item.name
 }
 
 function localeSwitchHref(code: string) {
@@ -22,7 +35,7 @@ function localeSwitchHref(code: string) {
   return `${base}${h}`
 }
 
-const activeHash = computed(() => route.hash)
+const contactTo = computed(() => localePath({ name: 'contact' }))
 </script>
 
 <template>
@@ -54,24 +67,24 @@ const activeHash = computed(() => route.hash)
               {{ loc.code.toUpperCase() }}
             </NuxtLink>
           </div>
-          <a
-            :href="sectionHref('#contact')"
+          <NuxtLink
+            :to="contactTo"
             class="rounded-full bg-dh-teal px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-dh-teal-dark"
           >
             {{ t('nav.ctaWork') }}
-          </a>
+          </NuxtLink>
         </div>
       </div>
 
       <ul
         class="hidden flex-1 items-center justify-center gap-6 text-sm font-medium text-slate-600 xl:flex"
       >
-        <li v-for="item in navItems" :key="item.hash">
-          <a
-            :href="sectionHref(item.hash)"
+        <li v-for="item in navItems" :key="item.labelKey">
+          <NuxtLink
+            :to="itemTo(item)"
             class="transition hover:text-dh-teal"
-            :class="activeHash === item.hash ? 'text-dh-teal' : ''"
-          >{{ t(item.labelKey) }}</a>
+            :class="isActive(item) ? 'text-dh-teal' : ''"
+          >{{ t(item.labelKey) }}</NuxtLink>
         </li>
       </ul>
 
@@ -95,12 +108,12 @@ const activeHash = computed(() => route.hash)
             {{ loc.code.toUpperCase() }}
           </NuxtLink>
         </div>
-        <a
-          :href="sectionHref('#contact')"
+        <NuxtLink
+          :to="contactTo"
           class="rounded-full bg-dh-teal px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-dh-teal-dark"
         >
           {{ t('nav.ctaWork') }}
-        </a>
+        </NuxtLink>
       </div>
     </nav>
   </header>

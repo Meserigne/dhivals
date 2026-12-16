@@ -21,7 +21,7 @@ Approche en 4 étapes :
 Valeurs : Impact durable, Intégrité, Excellence, Innovation, Engagement, Transmission.
 
 Contact :
-- Formulaire sur le site : section #contact (https://www.dhivals.com/#contact)
+- Formulaire sur le site : https://www.dhivals.com/contact (EN : https://www.dhivals.com/en/contact)
 - E-mail : Pmo@dhivals.com
 - LinkedIn : https://www.linkedin.com/company/dhivals/
 

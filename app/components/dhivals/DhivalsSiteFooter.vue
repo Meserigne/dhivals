@@ -10,23 +10,27 @@ function homeHash(hash: string) {
   return `${localePath({ name: 'index' })}${hash}`
 }
 
+function pageTo(name: string) {
+  return localePath({ name })
+}
+
 const enterpriseLinks = [
   { hash: '#histoire', labelKey: 'footer.links.story' },
-  { hash: '#services', labelKey: 'footer.links.services' },
-  { hash: '#approche', labelKey: 'footer.links.approach' },
+  { name: 'services', labelKey: 'footer.links.services' },
+  { name: 'approche', labelKey: 'footer.links.approach' },
   { hash: '#pourquoi', labelKey: 'footer.links.why' },
 ] as const
 
 const settingsLinks = [
-  { hash: '#mentions-legales', labelKey: 'footer.links.terms' },
-  { hash: '#confidentialite', labelKey: 'footer.links.privacy' },
-  { hash: '#cookies', labelKey: 'footer.links.cookies' },
+  { name: 'mentions-legales', labelKey: 'footer.links.terms' },
+  { name: 'confidentialite', labelKey: 'footer.links.privacy' },
+  { name: 'cookies', labelKey: 'footer.links.cookies' },
 ] as const
 
 const exploreLinks = [
-  { hash: '#ressources', labelKey: 'footer.links.resources' },
-  { hash: '#blog', labelKey: 'footer.links.blog' },
-  { hash: '#documents', labelKey: 'footer.links.documents' },
+  { name: 'contact', labelKey: 'footer.links.contact' },
+  { name: 'services', labelKey: 'footer.links.services' },
+  { name: 'approche', labelKey: 'footer.links.approach' },
 ] as const
 
 const socials = [
@@ -68,8 +72,14 @@ const socials = [
               {{ t('footer.columns.company') }}
             </h3>
             <ul class="mt-4 space-y-3 text-sm" role="list">
-              <li v-for="item in enterpriseLinks" :key="item.hash">
+              <li v-for="item in enterpriseLinks" :key="item.labelKey">
+                <NuxtLink
+                  v-if="'name' in item"
+                  :to="pageTo(item.name)"
+                  class="text-slate-600 transition hover:text-dh-teal"
+                >{{ t(item.labelKey) }}</NuxtLink>
                 <a
+                  v-else
                   :href="homeHash(item.hash)"
                   class="text-slate-600 transition hover:text-dh-teal"
                 >{{ t(item.labelKey) }}</a>
@@ -81,11 +91,11 @@ const socials = [
               {{ t('footer.columns.settings') }}
             </h3>
             <ul class="mt-4 space-y-3 text-sm" role="list">
-              <li v-for="item in settingsLinks" :key="item.hash">
-                <a
-                  :href="homeHash(item.hash)"
+              <li v-for="item in settingsLinks" :key="item.name">
+                <NuxtLink
+                  :to="pageTo(item.name)"
                   class="text-slate-600 transition hover:text-dh-teal"
-                >{{ t(item.labelKey) }}</a>
+                >{{ t(item.labelKey) }}</NuxtLink>
               </li>
             </ul>
           </div>
@@ -94,11 +104,11 @@ const socials = [
               {{ t('footer.columns.explore') }}
             </h3>
             <ul class="mt-4 space-y-3 text-sm" role="list">
-              <li v-for="item in exploreLinks" :key="item.hash">
-                <a
-                  :href="homeHash(item.hash)"
+              <li v-for="item in exploreLinks" :key="item.name">
+                <NuxtLink
+                  :to="pageTo(item.name)"
                   class="text-slate-600 transition hover:text-dh-teal"
-                >{{ t(item.labelKey) }}</a>
+                >{{ t(item.labelKey) }}</NuxtLink>
               </li>
             </ul>
           </div>

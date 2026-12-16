@@ -10,10 +10,6 @@ const points = [
   { key: 's3', icon: 'plus' as const, accent: 'gold' as const },
 ] as const
 
-function sectionHref(hash: string) {
-  return `${localePath({ name: 'index' })}${hash}`
-}
-
 /** Glissage depuis la gauche (translation négative → 0) + opacité, décalage entre les blocs */
 const whyRevealInView = ref<boolean | null>(null)
 const prefersReducedMotion = ref(false)
@@ -133,13 +129,13 @@ onUnmounted(() => {
               height="600"
             >
           </div>
-          <a
-            :href="sectionHref('#contact')"
+          <NuxtLink
+            :to="localePath({ name: 'contact' })"
             class="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-dh-teal px-7 py-3.5 text-sm font-semibold text-white shadow-md transition hover:bg-dh-teal-dark sm:text-base"
           >
             {{ t('whyDhivals.cta') }}
             <span aria-hidden="true">→</span>
-          </a>
+          </NuxtLink>
         </div>
 
         <ul class="flex flex-col gap-10 sm:gap-12" role="list">

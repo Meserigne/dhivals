@@ -16,10 +16,6 @@ let slideTimer: ReturnType<typeof setInterval> | undefined
 
 const prefersReducedMotion = ref(false)
 
-function sectionHref(hash: string) {
-  return `${localePath({ name: 'index' })}${hash}`
-}
-
 onMounted(async () => {
   if (!import.meta.client) return
 
@@ -159,8 +155,8 @@ onUnmounted(() => {
           </p>
 
           <div class="mt-10 flex flex-wrap items-center gap-4">
-            <a
-              :href="sectionHref('#services')"
+            <NuxtLink
+              :to="localePath({ name: 'services' })"
               class="inline-flex items-center gap-2 rounded-full bg-dh-teal px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-900/30 transition hover:bg-dh-teal-dark"
             >
               {{ t('hero.ctaServices') }}
@@ -178,9 +174,9 @@ onUnmounted(() => {
                   stroke-linejoin="round"
                 />
               </svg>
-            </a>
-            <a
-              :href="sectionHref('#contact')"
+            </NuxtLink>
+            <NuxtLink
+              :to="localePath({ name: 'contact' })"
               class="inline-flex items-center gap-2 rounded-full bg-dh-gold px-6 py-3 text-sm font-semibold text-slate-900 shadow-lg shadow-amber-900/20 transition hover:bg-dh-gold-deep"
             >
               {{ t('hero.ctaContact') }}
@@ -198,7 +194,7 @@ onUnmounted(() => {
                   stroke-linejoin="round"
                 />
               </svg>
-            </a>
+            </NuxtLink>
           </div>
         </div>
 

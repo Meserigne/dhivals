@@ -1,0 +1,9 @@
+# Google Search Console disavow file — Dhivals
+# Sampled 2026-12-16. Spam/PBN “buy backlinks” hosts pointing at dhivals.com.
+# Upload in Search Console → Disavow links. Do not publish this file on the site.
+
+domain:cmocheatsheets.com
+domain:theforbestimes.com
+domain:browardmac.shop
+domain:juaralaundry.com
+domain:wecelebrities.com
