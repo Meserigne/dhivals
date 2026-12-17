@@ -5,13 +5,13 @@
     "ogAlt": "Dhivals, conseil stratégique et impact durable au Sénégal",
     "home": {
       "title": "Dhivals - Conseil stratégique, ESG et impact au Sénégal",
-      "description": "Cabinet de conseil à Dakar : stratégie, ESG, performance sociale, territoires et leadership. Dhivals relie stratégie, durabilité, personnes et territoires en Afrique de l’Ouest."
+      "description": "Cabinet de conseil à Dakar : ESG au Sénégal, impact social, stratégie et performance. Dhivals relie durabilité, personnes et territoires en Afrique de l’Ouest."
     },
     "services": {
-      "title": "Services conseil ESG et stratégie - Dhivals Sénégal",
-      "description": "Offres Dhivals à Dakar : stratégie et transformation, ESG et performance sociale, parties prenantes et territoires, leadership et capacités.",
-      "h1": "Conseil stratégique, ESG et impact au Sénégal",
-      "lead": "Quatre accompagnements pour relier vision, performance et impact, ancrés dans les réalités du Sénégal et de l’Afrique de l’Ouest."
+      "title": "ESG et impact social au Sénégal - Dhivals",
+      "description": "Conseil ESG et impact social au Sénégal : performance sociale, parties prenantes, territoires et reporting. Cabinet Dhivals à Dakar.",
+      "h1": "ESG et impact social au Sénégal",
+      "lead": "Quatre accompagnements pour relier stratégie, ESG et impact social, ancrés dans les réalités du Sénégal et de l’Afrique de l’Ouest."
     },
     "approach": {
       "title": "Notre approche d’accompagnement - Dhivals",
@@ -36,6 +36,12 @@
     "cookies": {
       "title": "Politique cookies - Dhivals",
       "description": "Informations sur les cookies et traceurs utilisés sur le site Dhivals."
+    },
+    "esg": {
+      "title": "ESG au Sénégal et impact social - Dhivals Dakar",
+      "description": "ESG au Sénégal et impact social : Dhivals, cabinet à Dakar, accompagne organisations et institutions sur la performance sociale, les parties prenantes et les territoires.",
+      "h1": "ESG au Sénégal : passer de l’intention à l’impact social",
+      "lead": "Dhivals aide les organisations à ancrer l’ESG dans la réalité sénégalaise : performance sociale, communautés, territoires et décisions qui tiennent dans la durée."
     }
   },
   "nav": {
@@ -62,7 +68,7 @@
     "ctaContact": "Parler à l’équipe via le formulaire",
     "suggestions": {
       "s1": "Quels sont vos services ?",
-      "s2": "Comment se déroule un accompagnement ?",
+      "s2": "ESG et impact social au Sénégal ?",
       "s3": "Comment vous contacter ?"
     }
   },
@@ -113,6 +119,7 @@
     "eyebrow": "Nos services",
     "headline": "Transformer les intentions en actions concrètes.",
     "callout": "Nous aidons les organisations à naviguer la complexité, renforcer leur performance et créer une valeur durable en reliant stratégie, durabilité, personnes et territoires.",
+    "esgPageLink": "ESG au Sénégal et impact social",
     "whatWeDo": "Ce que nous faisons",
     "items": {
       "s1": {
@@ -124,7 +131,7 @@
       "s2": {
         "n": "02",
         "title": "ESG & Performance Sociale",
-        "text": "Nous aidons les organisations à renforcer la gestion des enjeux environnementaux, sociaux et parties prenantes, avec un focus sur la performance, la résilience et la création de valeur à long terme.",
+        "text": "Nous aidons les organisations à ancrer l’ESG et l’impact social au Sénégal : enjeux environnementaux, sociaux et parties prenantes, avec un focus sur la performance, la résilience et la valeur à long terme.",
         "whatWeDo": "Stratégie ESG & durabilité · Performance sociale · Évaluation des risques et de l'impact · Cadres de performance & reporting"
       },
       "s3": {
@@ -233,6 +240,7 @@
       "privacy": "Confidentialité",
       "cookies": "Cookies",
       "contact": "Contact",
+      "esg": "ESG et impact social",
       "resources": "Ressources",
       "blog": "Blog",
       "documents": "Documents"
@@ -243,6 +251,61 @@
       "instagram": "Dhivals sur Instagram",
       "linkedin": "Dhivals sur LinkedIn"
     }
+  },
+  "esgPage": {
+    "servicesLink": "Voir nos services ESG",
+    "approachLink": "Notre approche d’accompagnement",
+    "faqTitle": "Questions fréquentes sur l’ESG et l’impact social au Sénégal",
+    "cta": "Parler de votre enjeu ESG",
+    "ctaLead": "Diagnostic, feuille de route ou cadre de performance sociale : partons de votre contexte au Sénégal.",
+    "sections": [
+      {
+        "title": "Pourquoi l’ESG et l’impact social comptent au Sénégal",
+        "paragraphs": [
+          "Les organisations au Sénégal sont de plus en plus attendues sur leur impact social : communautés, emploi local, conditions de travail, territoires, et traçabilité des engagements. L’ESG n’est plus un exercice de communication. C’est un levier de licence d’opérer, de financement et de performance.",
+          "Dhivals, cabinet de conseil basé à Dakar, accompagne entreprises, institutions et bailleurs à relier stratégie, ESG et impact social, dans les réalités de l’Afrique de l’Ouest plutôt que dans des cadres copiés-collés."
+        ]
+      },
+      {
+        "title": "Ce que Dhivals fait concrètement",
+        "paragraphs": [
+          "Nous clarifions vos enjeux ESG (environnement, social, gouvernance) et votre impact social : ce qui compte vraiment pour vos parties prenantes, ce qui est mesurable, et ce que votre organisation peut tenir dans la durée.",
+          "Cela peut prendre la forme d’une stratégie ESG, d’un diagnostic de performance sociale, d’une évaluation des risques et des impacts, ou d’un cadre de reporting utile aux dirigeants comme aux partenaires.",
+          "Nous travaillons aussi l’interface avec les communautés et les territoires : engagement, valeur locale, investissement social, pour que l’impact social ne reste pas un chapitre isolé du rapport."
+        ]
+      },
+      {
+        "title": "Performance sociale, communautés et territoires",
+        "paragraphs": [
+          "L’impact social au Sénégal se joue souvent hors du siège : sites, chaînes de valeur, collectivités, jeunes, femmes, prestataires locaux. Une politique ESG solide relie ces terrains à la décision de direction.",
+          "Dhivals aide à poser des priorités, des indicateurs et une gouvernance interne, pour que l’impact social soit piloté comme la performance, pas seulement raconté."
+        ]
+      },
+      {
+        "title": "Comment nous travaillons",
+        "paragraphs": [
+          "Chaque accompagnement commence par l’écoute et le diagnostic, puis une co-construction avec vos équipes, la mise en œuvre, et l’évaluation d’impact. Pas de modèle unique : un cadre adapté à votre secteur, votre taille et votre ancrage territorial."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu’est-ce que l’ESG au Sénégal pour une organisation ?",
+        "a": "L’ESG recouvre la façon dont une organisation gère ses enjeux environnementaux, sociaux et de gouvernance. Au Sénégal, cela inclut souvent l’emploi local, les communautés, les territoires, le climat et la qualité du reporting vis-à-vis des bailleurs, des régulateurs et des partenaires."
+      },
+      {
+        "q": "Quelle différence entre RSE, ESG et impact social ?",
+        "a": "La RSE décrit souvent l’intention et les pratiques responsables. L’ESG structure les enjeux, les risques et la performance. L’impact social désigne les effets concrets sur les personnes et les territoires. Dhivals relie les trois pour qu’ils deviennent des décisions, pas seulement un discours."
+      },
+      {
+        "q": "Comment Dhivals accompagne l’impact social au Sénégal ?",
+        "a": "Par le diagnostic, la stratégie ESG, les cadres de performance sociale, l’engagement des parties prenantes et l’ancrage territorial. L’objectif est un impact social lisible, priorisé et suivi, adapté au contexte sénégalais."
+      },
+      {
+        "q": "Pour qui est cet accompagnement ?",
+        "a": "Entreprises, institutions, projets d’investissement et organisations qui opèrent au Sénégal ou en Afrique de l’Ouest et qui doivent clarifier leur ESG, leur performance sociale ou leur relation aux communautés."
+      }
+    ]
   },
   "legal": {
     "terms": {

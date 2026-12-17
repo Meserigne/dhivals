@@ -5,13 +5,13 @@
     "ogAlt": "Dhivals, strategic consulting and sustainable impact in Senegal",
     "home": {
       "title": "Dhivals - Strategic, ESG and impact consulting in Senegal",
-      "description": "Dakar-based consulting firm: strategy, ESG, social performance, territories and leadership. Dhivals connects strategy, sustainability, people and places in West Africa."
+      "description": "Dakar-based consulting firm: ESG in Senegal, social impact, strategy and performance. Dhivals connects sustainability, people and territories in West Africa."
     },
     "services": {
-      "title": "ESG and strategy consulting services - Dhivals Senegal",
-      "description": "Dhivals offers in Dakar: strategy and transformation, ESG and social performance, stakeholders and territories, leadership and capability.",
-      "h1": "Strategic, ESG and impact consulting in Senegal",
-      "lead": "Four ways of working that connect vision, performance and impact, grounded in Senegal and West Africa."
+      "title": "ESG and social impact in Senegal - Dhivals",
+      "description": "ESG and social impact consulting in Senegal: social performance, stakeholders, territories and reporting. Dhivals, based in Dakar.",
+      "h1": "ESG and social impact in Senegal",
+      "lead": "Four ways of working that connect strategy, ESG and social impact, grounded in Senegal and West Africa."
     },
     "approach": {
       "title": "Our advisory approach - Dhivals",
@@ -36,6 +36,12 @@
     "cookies": {
       "title": "Cookie policy - Dhivals",
       "description": "Information about cookies and similar technologies used on the Dhivals website."
+    },
+    "esg": {
+      "title": "ESG in Senegal and social impact - Dhivals Dakar",
+      "description": "ESG in Senegal and social impact: Dhivals, a Dakar-based firm, supports organisations on social performance, stakeholders and territories.",
+      "h1": "ESG in Senegal: from intent to social impact",
+      "lead": "Dhivals helps organisations ground ESG in Senegalese realities: social performance, communities, territories and decisions that last."
     }
   },
   "nav": {
@@ -62,7 +68,7 @@
     "ctaContact": "Talk to the team via the form",
     "suggestions": {
       "s1": "What services do you offer?",
-      "s2": "How does an engagement work?",
+      "s2": "ESG and social impact in Senegal?",
       "s3": "How can I contact you?"
     }
   },
@@ -113,6 +119,7 @@
     "eyebrow": "Our services",
     "headline": "Turning intentions into concrete action.",
     "callout": "We help organisations navigate complexity, strengthen performance and create lasting value by connecting strategy, sustainability, people and territories.",
+    "esgPageLink": "ESG in Senegal and social impact",
     "whatWeDo": "What we do",
     "items": {
       "s1": {
@@ -124,7 +131,7 @@
       "s2": {
         "n": "02",
         "title": "ESG & Social Performance",
-        "text": "We help organisations strengthen how they manage environmental, social and stakeholder issues, with a focus on performance, resilience and long-term value.",
+        "text": "We help organisations ground ESG and social impact in Senegal: environmental, social and stakeholder issues, with a focus on performance, resilience and long-term value.",
         "whatWeDo": "ESG & sustainability strategy · Social performance · Risk & impact assessment · Performance frameworks & reporting"
       },
       "s3": {
@@ -233,6 +240,7 @@
       "privacy": "Privacy",
       "cookies": "Cookies",
       "contact": "Contact",
+      "esg": "ESG and social impact",
       "resources": "Resources",
       "blog": "Blog",
       "documents": "Documents"
@@ -243,6 +251,61 @@
       "instagram": "Dhivals on Instagram",
       "linkedin": "Dhivals on LinkedIn"
     }
+  },
+  "esgPage": {
+    "servicesLink": "See our ESG services",
+    "approachLink": "Our advisory approach",
+    "faqTitle": "Frequently asked questions on ESG and social impact in Senegal",
+    "cta": "Talk about your ESG challenge",
+    "ctaLead": "Diagnosis, roadmap or social-performance framework: we start from your context in Senegal.",
+    "sections": [
+      {
+        "title": "Why ESG and social impact matter in Senegal",
+        "paragraphs": [
+          "Organisations in Senegal are increasingly expected to show social impact: communities, local jobs, working conditions, territories, and traceable commitments. ESG is no longer a communications exercise. It is a lever for licence to operate, financing and performance.",
+          "Dhivals, a Dakar-based advisory firm, helps companies, institutions and funders connect strategy, ESG and social impact to West African realities, rather than copy-paste frameworks."
+        ]
+      },
+      {
+        "title": "What Dhivals actually does",
+        "paragraphs": [
+          "We clarify your ESG issues (environment, social, governance) and your social impact: what truly matters to stakeholders, what can be measured, and what your organisation can sustain over time.",
+          "That can take the form of an ESG strategy, a social-performance diagnosis, a risk and impact assessment, or a reporting framework useful to executives and partners alike.",
+          "We also work the interface with communities and territories: engagement, local value, social investment, so social impact is not an isolated chapter of the report."
+        ]
+      },
+      {
+        "title": "Social performance, communities and territories",
+        "paragraphs": [
+          "Social impact in Senegal often plays out away from headquarters: sites, value chains, local authorities, youth, women, local suppliers. A robust ESG policy connects those grounds to executive decisions.",
+          "Dhivals helps set priorities, indicators and internal governance so social impact is managed like performance, not only narrated."
+        ]
+      },
+      {
+        "title": "How we work",
+        "paragraphs": [
+          "Every engagement starts with listening and diagnosis, then co-design with your teams, implementation, and impact evaluation. No single template: a frame fitted to your sector, size and territorial footprint."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does ESG in Senegal mean for an organisation?",
+        "a": "ESG covers how an organisation manages environmental, social and governance issues. In Senegal that often includes local employment, communities, territories, climate, and the quality of reporting to funders, regulators and partners."
+      },
+      {
+        "q": "What is the difference between CSR, ESG and social impact?",
+        "a": "CSR often describes intent and responsible practices. ESG structures issues, risks and performance. Social impact is the concrete effect on people and territories. Dhivals connects the three so they become decisions, not only a narrative."
+      },
+      {
+        "q": "How does Dhivals support social impact in Senegal?",
+        "a": "Through diagnosis, ESG strategy, social-performance frameworks, stakeholder engagement and territorial anchoring. The aim is social impact that is clear, prioritised and tracked, fitted to the Senegalese context."
+      },
+      {
+        "q": "Who is this support for?",
+        "a": "Companies, institutions, investment projects and organisations operating in Senegal or West Africa that need to clarify ESG, social performance or their relationship with communities."
+      }
+    ]
   },
   "legal": {
     "terms": {

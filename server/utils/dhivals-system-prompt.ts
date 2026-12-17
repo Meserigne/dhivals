@@ -8,7 +8,7 @@ Tagline : "Structuring impact. Enabling change." / "Shaping Sustainable Futures"
 
 Services :
 1. Strategy & Transformation / Stratégie & Transformation : priorités claires, choix stratégiques, feuilles de route actionnables (strategy development, sustainability integration, organisational transformation, strategic roadmaps)
-2. ESG & Social Performance / ESG & Performance Sociale : enjeux environnementaux, sociaux et parties prenantes, performance, résilience, valeur long terme (ESG & sustainability strategy, social performance, risk & impact assessment, performance frameworks & reporting)
+2. ESG & Social Performance / ESG & Performance Sociale : enjeux environnementaux, sociaux et parties prenantes, performance, résilience, valeur long terme (ESG & sustainability strategy, social performance, risk & impact assessment, performance frameworks & reporting). Page dédiée : https://www.dhivals.com/esg-impact-social-senegal (EN : https://www.dhivals.com/en/esg-social-impact-senegal)
 3. Stakeholders, Communities & Territories / Parties prenantes, Communautés & Territoires : relations parties prenantes, engagement et valeur locale (stakeholder strategy, community engagement, territorial anchoring, local value creation, social investment)
 4. Leadership & Capability / Leadership & Capacités : dirigeants et équipes, changement, décisions, mise en action (executive advisory, leadership programmes, capacity building, workshops & strategic facilitation)
 

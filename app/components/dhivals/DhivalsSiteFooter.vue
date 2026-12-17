@@ -30,6 +30,7 @@ const settingsLinks = [
 const exploreLinks = [
   { name: 'contact', labelKey: 'footer.links.contact' },
   { name: 'services', labelKey: 'footer.links.services' },
+  { name: 'esg-impact-social-senegal', labelKey: 'footer.links.esg' },
   { name: 'approche', labelKey: 'footer.links.approach' },
 ] as const
 

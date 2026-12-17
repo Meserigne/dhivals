@@ -1,4 +1,4 @@
-type SeoPage = 'home' | 'services' | 'approach' | 'contact' | 'legal' | 'privacy' | 'cookies'
+type SeoPage = 'home' | 'services' | 'approach' | 'contact' | 'legal' | 'privacy' | 'cookies' | 'esg'
 
 const SITE_URL = 'https://www.dhivals.com'
 const OG_IMAGE = `${SITE_URL}/assets/hero1.jpg`

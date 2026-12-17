@@ -55,6 +55,7 @@ const jsonLd = computed(() =>
         serviceType: [
           'Strategic consulting',
           'ESG and social performance',
+          'ESG au Sénégal et impact social',
           'Stakeholder and territorial engagement',
           'Leadership advisory',
         ],

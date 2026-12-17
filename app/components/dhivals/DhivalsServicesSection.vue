@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n()
+const localePath = useLocalePath()
 
 const itemKeys = ['s1', 's2', 's3', 's4'] as const
 
@@ -148,6 +149,15 @@ onUnmounted(() => {
           </div>
         </article>
       </div>
+
+      <p class="mt-12 text-center text-sm sm:text-base">
+        <NuxtLink
+          :to="localePath({ name: 'esg-impact-social-senegal' })"
+          class="font-semibold text-dh-teal underline-offset-4 hover:underline"
+        >
+          {{ t('services.esgPageLink') }}
+        </NuxtLink>
+      </p>
     </div>
   </section>
 </template>

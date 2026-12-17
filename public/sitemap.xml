@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -24,16 +24,34 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/services" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en/services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/services" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.dhivals.com/esg-impact-social-senegal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/esg-impact-social-senegal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en/esg-social-impact-senegal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/esg-impact-social-senegal" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.dhivals.com/en/esg-social-impact-senegal</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/esg-impact-social-senegal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en/esg-social-impact-senegal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/esg-impact-social-senegal" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dhivals.com/en/services</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.dhivals.com/services" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dhivals.com/en/services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dhivals.com/services" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
