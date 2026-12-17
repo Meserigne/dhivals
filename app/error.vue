@@ -7,7 +7,7 @@ const props = defineProps<{
 
 const is404 = computed(() => Number(props.error?.statusCode) === 404)
 const title = computed(() =>
-  is404.value ? 'Page introuvable — Dhivals' : 'Dhivals — Conseil stratégique, ESG et impact au Sénégal',
+  is404.value ? 'Page introuvable - Dhivals' : 'Dhivals - Conseil stratégique, ESG et impact au Sénégal',
 )
 
 useHead({

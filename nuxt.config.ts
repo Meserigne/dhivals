@@ -22,7 +22,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: 'Dhivals — Conseil stratégique, ESG et impact au Sénégal',
+      title: 'Dhivals - Conseil stratégique, ESG et impact au Sénégal',
       meta: [{ name: 'description', content: 'Cabinet de conseil à Dakar : stratégie, ESG, performance sociale, territoires et leadership.' }],
       link: [
         { rel: 'icon', type: 'image/png', href: '/assets/icon.png' },
