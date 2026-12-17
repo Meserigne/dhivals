@@ -112,12 +112,12 @@ useHead(() => ({
 </script>
 
 <template>
-  <div>
+  <div class="bg-white">
     <DhivalsInnerHeader
       :title="t('seo.esg.h1')"
       :lead="t('seo.esg.lead')"
     />
-    <article class="mx-auto max-w-3xl px-6 py-16 text-slate-700 sm:px-10 sm:py-20">
+    <article class="bg-white mx-auto max-w-3xl px-6 py-16 text-slate-700 sm:px-10 sm:py-20">
       <section
         v-for="(section, index) in sections"
         :key="section.title"
